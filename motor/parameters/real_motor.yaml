@@ -1,11 +1,15 @@
-name: "REAL DC Motor"
+name: "N20 DC Motor 2"
 
-# Electrical parameters
-R: 3.0          # Armature resistance [Ohm]
-L: 0.002        # Armature inductance [H]
-Ke: 0.02        # Back EMF constant [V*s/rad]
-Kt: 0.02        # Torque constant [N*m/A]
+# Electrical parameters (measured)
+R: 3.9          # Armature resistance [Ohm]
+L: 0.003107     # Armature inductance [H]
+Ke: 0.00661     # Back EMF constant [V*s/rad]
+Kt: 0.00661     # Torque constant [N*m/A]
 
-# Mechanical parameters
-J: 0.0001       # Moment of inertia [kg*m^2]
-b: 0.00001      # Viscous friction coefficient [N*m*s/rad]
+# Mechanical parameters (preliminary estimates)
+J: 1.1993818e-07       # Moment of inertia [kg*m^2]
+b: 1.069769e-06      # Viscous friction coefficient [N*m*s/rad]
+Tc: 0.00035631263 # N*m, Coulomb friction
+
+# Gearbox
+gear_ratio: 20  # Gear reduction ratio

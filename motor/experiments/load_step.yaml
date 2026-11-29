@@ -1,0 +1,10 @@
+name: "Load Torque Step Response"
+
+simulation:
+  duration: 4.0
+  samples: 2000
+
+input:
+  voltage: 6.0
+  load_torque: 0.005
+  load_step_time: 2.0

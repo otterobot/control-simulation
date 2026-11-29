@@ -1,0 +1,15 @@
+# N20 Motor 2 - provisional mechanical parameters
+# Source: step response CSV, coast segment 1.2 - 1.6 seconds
+# Absolute values conditional on 0.15 A == motor armature current at steady state
+# and on identical friction under drive and during Coast
+# This model does NOT reproduce observed acceleration; not a validated mechanical identification.
+name: "N20 Motor 2 (preliminary)"
+R: 3.9            # Ohm
+L: 0.003107       # H
+Ke: 0.00661       # V*s/rad, motor shaft
+Kt: 0.00661       # N*m/A, motor shaft
+J: 4.1993818e-07      # kg*m^2, provisional equivalent at motor shaft
+b: 1.069769e-06      # N*m*s/rad, provisional
+Tc: 0.00035631263     # N*m, Coulomb friction; REQUIRES code/model extension
+gear_ratio: 20
+encoder_cpr_output: 560
